@@ -45,8 +45,7 @@ After the image is built:
 - `charly.yml` — the `clawhub:` candy entity: the `nodejs` require and the
   `check:` assertions, plus the embedded `skill:` entity.
 - `package.json` — pins the `clawhub` npm package the build installs globally.
-- `CHANGELOG/` — per-CalVer release notes.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
